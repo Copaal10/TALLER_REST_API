@@ -1,0 +1,8 @@
+POST http://localhost:8080/posteos/crear
+Content-Type: application/json
+
+{
+  "id": 10,
+  "titulo": "Este es mi nuevo posteo",
+  "autor": "Alberto"
+}
